@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">GONMA</title>
+  <defs>
+    <linearGradient id="tile" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#51418c"/><stop offset=".48" stop-color="#28234e"/><stop offset="1" stop-color="#111a32"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="22" y1="20" x2="106" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eee4ff"/><stop offset=".27" stop-color="#a394ff"/><stop offset=".62" stop-color="#6e5be2"/><stop offset="1" stop-color="#31d4c0"/>
+    </linearGradient>
+    <linearGradient id="portal" x1="36" y1="25" x2="88" y2="105" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/><stop offset=".18" stop-color="#b9fff4"/><stop offset=".6" stop-color="#48d8c5"/><stop offset="1" stop-color="#169b9d"/>
+    </linearGradient>
+    <radialGradient id="jewel" cx=".32" cy=".22" r=".86">
+      <stop stop-color="#fff5ff"/><stop offset=".35" stop-color="#c4a4ff"/><stop offset=".75" stop-color="#8560ed"/><stop offset="1" stop-color="#4d3a9c"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#080b1d" flood-opacity=".55"/></filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="34" fill="#0b1024" opacity=".35"/>
+  <rect x="5.5" y="3.5" width="117" height="117" rx="33" fill="url(#tile)" stroke="url(#rim)" stroke-width="2.5" filter="url(#shadow)"/>
+  <path d="M18 35C22 18 38 8 59 7" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M27 31a42 42 0 1 0 77 34H70" fill="none" stroke="#080d24" stroke-opacity=".7" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 3)"/>
+  <path d="M27 31a42 42 0 1 0 77 34H70" fill="none" stroke="url(#portal)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <path d="M32 29a37 37 0 0 1 48-13" fill="none" stroke="#fff" stroke-opacity=".78" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="11.5" fill="#151330" opacity=".85"/>
+  <circle cx="64" cy="61" r="9.2" fill="url(#jewel)" stroke="#f3e7ff" stroke-opacity=".8" stroke-width="1.3"/>
+  <circle cx="61" cy="58" r="2.6" fill="#fff" opacity=".88"/>
+  <path d="M77 100c7-2 13-6 18-12" fill="none" stroke="#a4fff0" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+</svg>

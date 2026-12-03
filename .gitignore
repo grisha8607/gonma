@@ -1,0 +1,4 @@
+*.sqlite*
+.forma-payroll-preview.json
+.env*
+node_modules/
